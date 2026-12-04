@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="black-to-blue" color-interpolation-filters="sRGB">
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues="0.156863 1"/>
+      <feFuncG type="table" tableValues="0.525490 1"/>
+      <feFuncB type="table" tableValues="0.917647 1"/>
+    </feComponentTransfer>
+  </filter>
+</svg>

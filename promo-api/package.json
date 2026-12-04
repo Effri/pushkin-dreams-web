@@ -1,0 +1,23 @@
+{
+  "name": "pushkin-dreams",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "build:shop": "vite build --mode shop --outDir dist",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "csv-parse": "7.0.3",
+    "nodemailer": "10.6.1",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "swiper": "14.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "5.0.4",
+    "vite": "7.1.7"
+  }
+}

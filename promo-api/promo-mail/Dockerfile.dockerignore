@@ -1,0 +1,11 @@
+**
+!package.json
+!package-lock.json
+!promo-mail/
+!promo-mail/server.mjs
+!promo-mail/campaign.mjs
+!promo-mail/privacy.mjs
+!promo-mail/admin.mjs
+!promo-mail/admin.css
+!promo-mail/promo-code.txt
+!promo-mail/promo-code.html

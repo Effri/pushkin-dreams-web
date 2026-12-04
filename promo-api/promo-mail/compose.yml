@@ -1,0 +1,54 @@
+services:
+  promo-api:
+    build:
+      context: ..
+      dockerfile: promo-mail/Dockerfile
+    restart: unless-stopped
+    init: true
+    environment:
+      PROMO_ORIGIN: "${PROMO_ORIGIN:?Set the site's canonical HTTPS origin}"
+      PROMO_START: "${PROMO_START:?Set the campaign start with +03:00}"
+      PROMO_END: "${PROMO_END:-}"
+      PROMO_HOURS: "${PROMO_HOURS:-24}"
+      PROMO_RETENTION_DAYS: "${PROMO_RETENTION_DAYS:-7}"
+      PROMO_TEST_RECIPIENT: "${PROMO_TEST_RECIPIENT:-}"
+      PROMO_DB: /app/data/promo.sqlite3
+      PROMO_KEY_FILE: /run/secrets/campaign_key
+      PROMO_ADMIN_USER: "${PROMO_ADMIN_USER:?Set the admin username}"
+      PROMO_ADMIN_PASSWORD_FILE: /run/secrets/admin_password
+      SMTP_HOST: "${SMTP_HOST:?Set the SMTP host}"
+      SMTP_PORT: "${SMTP_PORT:-465}"
+      SMTP_TLS_MODE: "${SMTP_TLS_MODE:-}"
+      SMTP_USER: "${SMTP_USER:?Set the SMTP username}"
+      SMTP_FROM: "${SMTP_FROM:?Set the confirmed sender}"
+      SMTP_PASSWORD_FILE: /run/secrets/smtp_password
+    secrets:
+      - campaign_key
+      - admin_password
+      - smtp_password
+    volumes:
+      - promo-data:/app/data
+    networks:
+      - web-proxy
+    healthcheck:
+      test: ["CMD", "node", "-e", "const s=require('node:net').connect(8787,'127.0.0.1');s.on('connect',()=>s.end());s.on('error',()=>process.exit(1));s.setTimeout(1000,()=>process.exit(1));"]
+      interval: 15s
+      timeout: 2s
+      retries: 3
+
+networks:
+  web-proxy:
+    external: true
+    name: "${PROMO_DOCKER_NETWORK:?Set the existing nginx Docker network}"
+
+volumes:
+  promo-data:
+    name: "${PROMO_DATA_VOLUME:?Set a distinct data volume for each campaign}"
+
+secrets:
+  campaign_key:
+    file: "${PROMO_HOST_KEY_FILE:?Set the private host path to the campaign key}"
+  admin_password:
+    file: "${PROMO_HOST_ADMIN_PASSWORD_FILE:?Set the private host path to the admin password}"
+  smtp_password:
+    file: "${PROMO_HOST_SMTP_PASSWORD_FILE:?Set the private host path to the SMTP password}"
