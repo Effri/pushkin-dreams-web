@@ -6,22 +6,51 @@
     <title>Мерч шоу «Сны Пушкина»</title>
     <meta name="robots" content="noindex">
     <base href="../">
-    <script type="module" crossorigin src="./assets/shop-Bcp9hR_q.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/InticketsOverlay-S30MEruG.js">
-    <link rel="modulepreload" crossorigin href="./assets/preload-helper-PPVm8Dsz.js">
-    <link rel="stylesheet" crossorigin href="./assets/InticketsOverlay-B57LIJiE.css">
-    <link rel="stylesheet" crossorigin href="./assets/shop-CWzS_uko.css">
+    <script type="module" crossorigin src="./assets/shop-dyDFlPbB.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/SiteFooter-ue7NWyn5.js">
+    <link rel="stylesheet" crossorigin href="./assets/SiteFooter-DgEB9Y9v.css">
+    <link rel="stylesheet" crossorigin href="./assets/shop-DcszHWZ1.css">
   </head>
   <body>
-    <div id="root">
-      <main class="shop shop-startup" aria-label="Загрузка магазина" aria-busy="true">
-        <section class="shop-section shop-catalog" aria-hidden="true">
-          <div class="shop-startup__heading"></div>
-          <div class="shop-grid">
-            <div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div><div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div><div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div><div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div>
-          </div>
-        </section>
-      </main>
+    <div id="root"><main class="shop shop-startup" aria-label="Загрузка магазина" aria-busy="true">
+  <section class="shop-section shop-catalog shop-startup__catalog" aria-hidden="true">
+    <div class="shop-startup__heading"></div>
+    <div class="shop-grid">
+      <div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div>
+      <div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div>
+      <div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div>
+      <div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div>
     </div>
+  </section>
+  <section class="shop-section shop-detail shop-startup__product" aria-hidden="true">
+    <div class="shop-startup__back"></div>
+    <div class="shop-photo shop-startup__image" data-status="loading"></div>
+    <div class="shop-startup__text">
+      <div class="shop-startup__heading"></div>
+      <div class="shop-startup__line"></div>
+      <div class="shop-startup__control"></div>
+    </div>
+  </section>
+  <section class="shop-section shop-startup__cart" aria-hidden="true">
+    <div class="shop-startup__back"></div>
+    <div class="shop-startup__heading"></div>
+    <div class="shop-startup__item">
+      <div class="shop-photo" data-status="loading"></div>
+      <div class="shop-startup__text"><div class="shop-startup__line"></div><div class="shop-startup__control"></div></div>
+    </div>
+    <div class="shop-startup__item">
+      <div class="shop-photo" data-status="loading"></div>
+      <div class="shop-startup__text"><div class="shop-startup__line"></div><div class="shop-startup__control"></div></div>
+    </div>
+  </section>
+</main>
+<script>
+  (() => {
+    const params = new URLSearchParams(location.search);
+    const view = params.get('view') === 'cart' ? 'cart' : params.get('product') ? 'product' : 'catalog';
+    document.querySelector('.shop-startup').dataset.view = view;
+  })();
+</script>
+</div>
   </body>
 </html>
