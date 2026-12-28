@@ -3,19 +3,43 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Мерч шоу «Сны Пушкина»</title>
+
+    <title>Магия «Снов Пушкина» — теперь с тобой!</title>
+    <meta name="description" content="Когда вещи — не просто сувениры, а ключи к миру сказок и чудес!">
     <meta name="robots" content="noindex">
     <base href="../">
-    <script type="module" crossorigin src="./assets/shop-CZ85_quB.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/SiteFooter-Cq8d4bLY.js">
-    <link rel="stylesheet" crossorigin href="./assets/SiteFooter-Dkq2nAG6.css">
-    <link rel="stylesheet" crossorigin href="./assets/shop-DcszHWZ1.css">
+    <link rel="icon" href="./favicon.png" type="image/png" sizes="150x150">
+    <script type="module" crossorigin src="./assets/shop-BdO69DxE.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/footerLinks-BCqY-lLr.js">
+    <link rel="stylesheet" crossorigin href="./assets/footerLinks-CyPEjR9h.css">
+    <link rel="stylesheet" crossorigin href="./assets/shop-B63JETGK.css">
   </head>
   <body>
+    <script>
+      (function (window, document) {
+        window.ym = window.ym || function () {
+          (window.ym.a = window.ym.a || []).push(arguments);
+        };
+        window.ym.l = Date.now();
+        const tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://mc.yandex.ru/metrika/tag.js';
+        document.head.appendChild(tag);
+        window.ym(100803950, 'init', {
+          webvisor: false,
+          clickmap: true,
+          accurateTrackBounce: true,
+          trackLinks: true,
+        });
+      })(window, document);
+    </script>
+    <noscript><img src="https://mc.yandex.ru/watch/100803950" style="position:absolute; left:-9999px;" alt=""></noscript>
     <div id="root"><main class="shop shop-startup" aria-label="Загрузка магазина" aria-busy="true">
   <section class="shop-section shop-catalog shop-startup__catalog" aria-hidden="true">
     <div class="shop-startup__heading"></div>
     <div class="shop-grid">
+      <div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div>
+      <div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div>
       <div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div>
       <div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div>
       <div class="shop-card"><div class="shop-photo" data-status="loading"></div><div class="shop-startup__caption"></div></div>
@@ -48,6 +72,7 @@
   (() => {
     const params = new URLSearchParams(location.search);
     const view = params.get('view') === 'cart' ? 'cart' : params.get('product') ? 'product' : 'catalog';
+    document.documentElement.dataset.shopView = view;
     document.querySelector('.shop-startup').dataset.view = view;
   })();
 </script>

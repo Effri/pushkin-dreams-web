@@ -2,123 +2,27 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" href="./favicon-32.png" type="image/png" sizes="32x32" />
+    <base href="./" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preload" as="image" href="./assets/hero/hero-mobile.webp" media="(max-width: 899px)" fetchpriority="high" />
-    <meta name="theme-color" content="#080909" />
-    <meta name="description" content="Масштабное театрально-цирковое шоу «Сны Пушкина» в Лужниках. Более 350 000 зрителей. Без животных. Даты показов и билеты — на официальном сайте.">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-
-    <!--  -->
-    <link rel="canonical" href="https://pushkin.show/">
-    <meta property="og:locale" content="ru_RU">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Сны Пушкина">
-    <meta property="og:title" content="Официальный сайт театрально-циркового шоу Сны Пушкина | Москва">
-    <meta property="og:description" content="Масштабное театрально-цирковое шоу «Сны Пушкина» в Лужниках. Более 350 000 зрителей. Без животных. Даты показов и билеты — на официальном сайте.">
-    <meta property="og:url" content="https://pushkin.show/">
-
+    <meta name="theme-color" content="#2886ea" />
+    <meta name="description" content="Сны Пушкина — цирк, театр и чудеса для всей семьи в Лужниках. Выберите дату и купите билеты на официальном сайте." />
+    <link rel="icon" href="./favicon.png" type="image/png" sizes="150x150" />
+    <link rel="canonical" href="https://pushkin.show/" />
+    <meta property="og:title" content="Сны Пушкина — шоу для всей семьи" />
+    <meta property="og:description" content="Цирк. Театр. Чудеса. Шоу для маленьких и взрослых зрителей в Лужниках." />
+    <meta property="og:url" content="https://pushkin.show/" />
     <meta property="og:image" content="https://pushkin.show/social/pushkin-show-og-90e616ec.jpg" />
-    <meta property="og:image:secure_url" content="https://pushkin.show/social/pushkin-show-og-90e616ec.jpg" />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Луна с бордовым пером — образ шоу «Сны Пушкина»" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Официальный сайт театрально-циркового шоу Сны Пушкина | Москва" />
-    <meta
-      name="twitter:description"
-      content="Масштабное театрально-цирковое шоу «Сны Пушкина» в Лужниках. Более 350 000 зрителей. Без животных. Даты показов и билеты — на официальном сайте."
-    />
-    <meta name="twitter:image" content="https://pushkin.show/social/pushkin-show-og-90e616ec.jpg" />
-    <meta name="twitter:image:alt" content="Луна с бордовым пером — образ шоу «Сны Пушкина»" />
-
-    <script type="application/ld+json" id="pushkin-structured-data">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "Organization",
-            "@id": "https://pushkin.show/#organization",
-            "name": "ООО «НЛНК»",
-            "url": "https://pushkin.show/",
-            "logo": "https://pushkin.show/static/media/logo.svg",
-            "taxID": "9714053773",
-            "identifier": {
-              "@type": "PropertyValue",
-              "propertyID": "ОГРН",
-              "value": "1247700476880"
-            },
-            "email": "info@pushkin.show",
-            "telephone": "+7-926-719-00-14",
-            "address": {
-              "@type": "PostalAddress",
-              "postalCode": "115191",
-              "addressLocality": "Москва",
-              "streetAddress": "пер. Духовской, д. 17, стр. 11, помещ. 12/2Э",
-              "addressCountry": "RU"
-            },
-            "sameAs": [
-              "https://vk.com/pushkin.show",
-              "https://t.me/pushkinshow"
-            ]
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://pushkin.show/#website",
-            "url": "https://pushkin.show/",
-            "name": "Сны Пушкина",
-            "inLanguage": "ru-RU",
-            "publisher": { "@id": "https://pushkin.show/#organization" }
-          },
-          {
-            "@type": "Place",
-            "@id": "https://pushkin.show/#venue",
-            "name": "УСЗ «Дружба»",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "ул. Лужники, д. 24, стр. 5",
-              "addressLocality": "Москва",
-              "addressCountry": "RU"
-            }
-          },
-          {
-            "@type": ["EventSeries", "PerformingArtsEvent"],
-            "@id": "https://pushkin.show/#show",
-            "name": "Сны Пушкина",
-            "description": "Масштабное театрально-цирковое шоу «Сны Пушкина» в Лужниках. Более 350 000 зрителей. Без животных. Даты показов и билеты — на официальном сайте.",
-            "url": "https://pushkin.show/",
-            "image": "https://pushkin.show/social/pushkin-show-og-90e616ec.jpg",
-            "inLanguage": "ru-RU",
-            "mainEntityOfPage": { "@id": "https://pushkin.show/#webpage" },
-            "organizer": { "@id": "https://pushkin.show/#organization" },
-            "location": { "@id": "https://pushkin.show/#venue" }
-          },
-          {
-            "@type": "WebPage",
-            "@id": "https://pushkin.show/#webpage",
-            "url": "https://pushkin.show/",
-            "name": "Официальный сайт театрально-циркового шоу Сны Пушкина | Москва",
-            "description": "Масштабное театрально-цирковое шоу «Сны Пушкина» в Лужниках. Более 350 000 зрителей. Без животных. Даты показов и билеты — на официальном сайте.",
-            "inLanguage": "ru-RU",
-            "isPartOf": { "@id": "https://pushkin.show/#website" },
-            "mainEntity": { "@id": "https://pushkin.show/#show" },
-            "about": { "@id": "https://pushkin.show/#show" }
-          }
-        ]
-      }
-    </script>
-
-
-    <title>Официальный сайт театрально-циркового шоу Сны Пушкина | Москва</title>
-    
-    <script type="module" crossorigin src="./assets/main-CsY6z4n1.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/SiteFooter-Cq8d4bLY.js">
-    <link rel="modulepreload" crossorigin href="./assets/TicketPromotion-BzGj_Z9Q.js">
-    <link rel="stylesheet" crossorigin href="./assets/main-styles-01b3f0d2.css">
-    
-    
+    <title>Сны Пушкина — шоу для всей семьи</title>
+    <script type="module" crossorigin src="./assets/children-CxIEyEVe.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/footerLinks-BCqY-lLr.js">
+    <link rel="modulepreload" crossorigin href="./assets/InticketsOverlay-Cxh9DKiq.js">
+    <link rel="modulepreload" crossorigin href="./assets/NavigationMenu-OpgXNMbj.js">
+    <link rel="modulepreload" crossorigin href="./assets/AboutDialog-CO3JyAPz.js">
+    <link rel="stylesheet" crossorigin href="./assets/footerLinks-CyPEjR9h.css">
+    <link rel="stylesheet" crossorigin href="./assets/InticketsOverlay-hryaYlgN.css">
+    <link rel="stylesheet" crossorigin href="./assets/NavigationMenu-Cb6bEtzA.css">
+    <link rel="stylesheet" crossorigin href="./assets/AboutDialog-BbB-Ykdc.css">
+    <link rel="stylesheet" crossorigin href="./assets/children-B6IulmEc.css">
   </head>
   <body>
     <!-- Yandex.Metrika counter -->
@@ -133,15 +37,6 @@
       ym(100803950, 'init', {webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
     </script>
     <noscript><div><img src="https://mc.yandex.ru/watch/100803950" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-    <script>
-      (function () {
-        var script = document.createElement('script');
-        script.src = './pskhow.js';
-        script.async = false;
-        document.body.appendChild(script);
-      })();
-    </script>
-    <!-- /Yandex.Metrika counter -->
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>
